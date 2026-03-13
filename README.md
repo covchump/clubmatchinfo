@@ -59,7 +59,7 @@ Yes! Tap a club name on the Home screen to switch between clubs.
 Having trouble or found a bug? We're here to help:
 
 - **Report an issue:** [Open an issue](https://github.com/covchump/clubmatchinfo/issues)
-- **Email:** *(add your support email here)*
+- **Email:** *covchump@covchump.com*
 
 ---
 
